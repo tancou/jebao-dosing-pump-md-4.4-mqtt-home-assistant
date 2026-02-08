@@ -75,13 +75,13 @@ Build a production-ready MQTT bridge that exposes a Jebao MD 4.4 dosing pump as 
 - `README.md` — usage documentation
 
 ### Definition of Done
-- [ ] `npx tsc --noEmit` exits with code 0
-- [ ] `npx biome check src/` exits with code 0
-- [ ] `npm test` exits with code 0, all tests green
-- [ ] `npm run build` produces `dist/index.js`
-- [ ] `docker build -t jebao-mqtt-test .` succeeds
-- [ ] Running without env vars exits with code 1 and clear error message
-- [ ] All 14 MQTT Discovery payloads include `origin`, `device`, `unique_id`, `availability`
+- [x] `npx tsc --noEmit` exits with code 0
+- [x] `npx biome check src/` exits with code 0
+- [x] `npm test` exits with code 0, all tests green
+- [x] `npm run build` produces `dist/index.js`
+- [x] `docker build -t jebao-mqtt-test .` succeeds
+- [x] Running without env vars exits with code 1 and clear error message
+- [x] All 14 MQTT Discovery payloads include `origin`, `device`, `unique_id`, `availability`
 
 ### Must Have
 - All 9 switches (master, pump1-4, pump1_cron-pump4_cron) functional
