@@ -4,7 +4,7 @@
  */
 
 declare module 'jebao-dosing-pump-md-4.4' {
-  import { EventEmitter } from 'events';
+  import { EventEmitter } from 'node:events';
 
   /**
    * Options for JebaoDevice configuration
@@ -150,12 +150,9 @@ declare module 'jebao-dosing-pump-md-4.4' {
      * Emitted on connection errors
      * @event error
      */
-    on(
-      event: 'error',
-      listener: (error: Error | string, buffer?: Buffer) => void
-    ): this;
+    on(event: 'error', listener: (error: Error | string, buffer?: Buffer) => void): this;
 
-    on(event: string, listener: (...args: any[]) => void): this;
+    on(event: string, listener: (...args: unknown[]) => void): this;
   }
 
   /**
@@ -207,11 +204,5 @@ declare module 'jebao-dosing-pump-md-4.4' {
   }>;
 
   export { JebaoDevice, JebaoDiscovery, JebaoActions };
-  export type {
-    JebaoDeviceOptions,
-    JebaoPumpData,
-    PumpState,
-    PumpSchedule,
-    PumpCronConfig,
-  };
+  export type { JebaoDeviceOptions, JebaoPumpData, PumpCronConfig, PumpSchedule, PumpState };
 }

@@ -2,17 +2,12 @@
 
 import type {
   JebaoPumpData,
-  PumpState,
-  PumpSchedule,
   PumpCronConfig,
+  PumpSchedule,
+  PumpState,
 } from 'jebao-dosing-pump-md-4.4';
 
-export type {
-  JebaoPumpData,
-  PumpState,
-  PumpSchedule,
-  PumpCronConfig,
-};
+export type { JebaoPumpData, PumpCronConfig, PumpSchedule, PumpState };
 
 export interface BridgeConfig {
   deviceIp: string;
@@ -74,6 +69,10 @@ export interface SwitchEntityConfig extends BaseMqttEntityConfig {
 
 export interface SensorEntityConfig extends BaseMqttEntityConfig {
   state_topic: string;
+  value_template: string;
+  unit_of_measurement: string;
+  state_class: string;
+  retain: boolean;
   icon?: string;
 }
 
@@ -82,4 +81,5 @@ export interface BinarySensorEntityConfig extends BaseMqttEntityConfig {
   payload_on: string;
   payload_off: string;
   device_class: string;
+  retain: boolean;
 }
