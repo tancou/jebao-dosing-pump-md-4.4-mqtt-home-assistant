@@ -1101,7 +1101,7 @@ Wave 3 (After Wave 2):
 
 ---
 
-- [ ] 9. README Documentation
+- [x] 9. README Documentation
 
   **What to do**:
   - Create `README.md` with:
