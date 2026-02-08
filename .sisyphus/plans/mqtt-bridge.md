@@ -890,7 +890,7 @@ Wave 3 (After Wave 2):
 
 ---
 
-- [ ] 7. Unit Tests
+- [x] 7. Unit Tests
 
   **What to do**:
   - Create `src/__tests__/config.test.ts`:
