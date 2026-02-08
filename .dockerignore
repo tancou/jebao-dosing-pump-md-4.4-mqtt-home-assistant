@@ -1,0 +1,26 @@
+# Dependencies (will be installed in container)
+node_modules/
+
+# Build output (will be generated in container)
+dist/
+
+# Environment variables (should be passed via docker-compose)
+.env
+
+# Git
+.git/
+.gitignore
+
+# Documentation
+*.md
+
+# IDE
+.vscode/
+.idea/
+
+# Logs
+logs/
+*.log
+
+# Sisyphus (planning artifacts)
+.sisyphus/
