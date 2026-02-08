@@ -1,0 +1,16 @@
+version: "3"
+services:
+  app:
+    image: tancou/jebao-dosing-pump-md-4.4-mqtt-home-assistant:${TAG:-latest}
+    build:
+      context: .
+    environment:
+      - DEVICE_IP=${DEVICE_IP}
+      - MQTT_BROKER_URL=${MQTT_BROKER_URL}
+      - MQTT_USERNAME=${MQTT_USERNAME}
+      - MQTT_PASSWORD=${MQTT_PASSWORD}
+      - DEVICE_ID=${DEVICE_ID:-jebao_md44}
+      - DISCOVERY_PREFIX=${DISCOVERY_PREFIX:-homeassistant}
+      - POLL_INTERVAL=${POLL_INTERVAL:-30000}
+      - LOG_LEVEL=${LOG_LEVEL:-info}
+    restart: unless-stopped

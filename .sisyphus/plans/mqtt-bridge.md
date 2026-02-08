@@ -999,7 +999,7 @@ Wave 3 (After Wave 2):
 
 ---
 
-- [ ] 8. Docker & Deployment Files
+- [x] 8. Docker & Deployment Files
 
   **What to do**:
   - Create `Dockerfile` — multi-stage build:
