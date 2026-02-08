@@ -787,7 +787,7 @@ Wave 3 (After Wave 2):
 
 ---
 
-- [ ] 6. Entry Point
+- [x] 6. Entry Point
 
   **What to do**:
   - Create `src/index.ts`:
