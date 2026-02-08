@@ -1246,11 +1246,11 @@ node dist/index.js 2>&1
 ```
 
 ### Final Checklist
-- [ ] All "Must Have" items present (9 switches, 4 sensors, 1 binary sensor, LWT, HA restart detection, command serialization, graceful shutdown, pino logging, unit tests, Docker)
-- [ ] All "Must NOT Have" items absent (no HTTP, no UDP discovery, no multi-pump, no cron editing, no `as any`, no abbreviated keys)
-- [ ] All 9 commits made with descriptive messages
-- [ ] `npx tsc --noEmit` passes
-- [ ] `npx biome check src/` passes
-- [ ] `npm test` passes (≥19 tests, 0 failures)
-- [ ] `docker build .` succeeds
-- [ ] README.md is complete and not a placeholder
+- [x] All "Must Have" items present (9 switches, 4 sensors, 1 binary sensor, LWT, HA restart detection, command serialization, graceful shutdown, pino logging, unit tests, Docker)
+- [x] All "Must NOT Have" items absent (no HTTP, no UDP discovery, no multi-pump, no cron editing, no `as any`, no abbreviated keys)
+- [x] All 9 commits made with descriptive messages
+- [x] `npx tsc --noEmit` passes
+- [x] `npx biome check src/` passes
+- [x] `npm test` passes (≥19 tests, 0 failures)
+- [x] `docker build .` succeeds
+- [x] README.md is complete and not a placeholder
