@@ -25,8 +25,8 @@ MQTT bridge that exposes a [Jebao MD 4.4 dosing pump](https://github.com/tancou/
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/tancou/jebao-dosing-pump-md-4.4-mqtt-home-assistant.git
-   cd jebao-dosing-pump-md-4.4-mqtt-home-assistant
+   git clone https://github.com/tancou/jebao-dosing-pump-md-4-4-mqtt-home-assistant.git
+   cd jebao-dosing-pump-md-4-4-mqtt-home-assistant
    ```
 
 2. Copy the environment template and edit it:
@@ -57,8 +57,8 @@ The bridge will automatically connect to your pump and publish discovery message
 
 1. Clone and install:
    ```bash
-   git clone https://github.com/tancou/jebao-dosing-pump-md-4.4-mqtt-home-assistant.git
-   cd jebao-dosing-pump-md-4.4-mqtt-home-assistant
+   git clone https://github.com/tancou/jebao-dosing-pump-md-4-4-mqtt-home-assistant.git
+   cd jebao-dosing-pump-md-4-4-mqtt-home-assistant
    npm install
    npm run build
    ```

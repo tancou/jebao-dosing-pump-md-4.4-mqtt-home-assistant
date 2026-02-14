@@ -9,7 +9,7 @@ import type {
 } from './types/index';
 
 const PACKAGE_VERSION = '1.0.0';
-const GITHUB_URL = 'https://github.com/tancou/jebao-dosing-pump-md-4.4-mqtt-home-assistant';
+const GITHUB_URL = 'https://github.com/tancou/jebao-dosing-pump-md-4-4-mqtt-home-assistant';
 const GITHUB_ISSUES_URL = `${GITHUB_URL}/issues`;
 
 function buildOrigin(): MqttOriginConfig {

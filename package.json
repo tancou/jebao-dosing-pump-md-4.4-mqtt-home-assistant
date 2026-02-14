@@ -1,5 +1,5 @@
 {
-  "name": "jebao-dosing-pump-md-4.4-mqtt-home-assistant",
+  "name": "jebao-dosing-pump-md-4-4-mqtt-home-assistant",
   "version": "1.0.0",
   "description": "MQTT bridge for Jebao MD 4.4 dosing pump with Home Assistant auto-discovery",
   "main": "dist/index.js",

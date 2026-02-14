@@ -1,7 +1,7 @@
 version: "3"
 services:
   app:
-    image: tancou/jebao-dosing-pump-md-4.4-mqtt-home-assistant:${TAG:-latest}
+    image: tancou/jebao-dosing-pump-md-4-4-mqtt-home-assistant:${TAG:-latest}
     build:
       context: .
     environment:
