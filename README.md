@@ -16,7 +16,7 @@ MQTT bridge that exposes a [Jebao MD 4.4 dosing pump](https://github.com/tancou/
 
 ## Prerequisites
 
-- **Node.js 18+** (if running without Docker)
+- **Node.js 25+** (if running without Docker)
 - **MQTT Broker** (Mosquitto, etc.) accessible on your network
 - **Jebao MD 4.4 Dosing Pump** on the same local network with a known IP address
 - **Home Assistant** with MQTT integration configured
@@ -150,7 +150,7 @@ All topics use the pattern `jebao_md44/<DEVICE_ID>/<entity>/<topic_type>`.
 
 ### Prerequisites
 
-- Node.js 18+
+- Node.js 25+
 - npm or yarn
 
 ### Commands

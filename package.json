@@ -11,13 +11,7 @@
     "lint": "biome check src/",
     "lint:fix": "biome check --write src/"
   },
-  "keywords": [
-    "jebao",
-    "dosing-pump",
-    "mqtt",
-    "home-assistant",
-    "iot"
-  ],
+  "keywords": ["jebao", "dosing-pump", "mqtt", "home-assistant", "iot"],
   "author": "",
   "license": "MIT",
   "dependencies": {
@@ -33,6 +27,6 @@
     "typescript": "^5.0.0"
   },
   "engines": {
-    "node": ">=18.0.0"
+    "node": ">=25.0.0"
   }
 }
